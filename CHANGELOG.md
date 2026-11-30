@@ -67,8 +67,8 @@ Releases that have at least been deployed to staging, BUT NOT necessarily releas
 ## [1.1.166] - 2026-11-15
 ### Changed
 - SDK - Retargeted the .NET projects from .NET 10 to .NET 11 to build on the .NET 11 runtime
-- Dependencies - Removed redundant Microsoft.Extensions.DependencyInjection.Abstractions and Microsoft.Extensions.Hosting.Abstractions package references, as the .NET 11 shared framework now supplies them
-- Compiler - Enabled the runtime-async compiler feature, so async code is compiled against the .NET 11 runtime's native async support
+- Dependencies - Removed package references now supplied by the .NET 11 shared framework
+- Compiler - Enabled the runtime-async compiler feature for .NET 11's native async support
 - SDK - Updated DotNet SDK to 11.0.100
 - Dependencies - Updated SonarAnalyzer.CSharp to 10.36.0.15337
 - Dependencies - Updated xunit.analyzers to 2.3.0
@@ -134,7 +134,7 @@ Releases that have at least been deployed to staging, BUT NOT necessarily releas
 
 ## [1.1.158] - 2026-09-05
 ### Fixed
-- Declared explicit IncludeAssets on PackageReference entries across all projects to satisfy tightened FunFair.BuildCheck validation
+- Declared explicit IncludeAssets on PackageReference entries to satisfy FunFair.BuildCheck
 ### Changed
 - Dependencies - Updated FunFair.CodeAnalysis to 7.2.13.2323
 - Dependencies - Updated xunit.analyzers to 2.0.0
@@ -148,7 +148,7 @@ Releases that have at least been deployed to staging, BUT NOT necessarily releas
 - Dependencies - Updated SonarAnalyzer.CSharp to 10.33.0.1635
 - Dependencies - Updated FunFair.Test.Source.Generator to 6.4.0.2617
 - Dependencies - Updated FunFair.Test to 6.4.0.2617
-- Dependencies - Switched xunit.v3.mtp-v2 to xunit.v3.aot.mtp-v2 in test projects to match FunFair.Test.Common's AOT xunit v3 packages
+- Dependencies - Switched xunit.v3.mtp-v2 to xunit.v3.aot.mtp-v2 in test projects
 
 ## [1.1.157] - 2026-08-20
 ### Changed
@@ -197,10 +197,10 @@ Releases that have at least been deployed to staging, BUT NOT necessarily releas
 
 ## [1.1.150] - 2026-06-11
 ### Added
-- Credfeto.Services.Startup.Interfaces.Tests project to collect code coverage for Credfeto.Services.Startup.Interfaces assembly
+- Credfeto.Services.Startup.Interfaces.Tests project for Credfeto.Services.Startup.Interfaces coverage
 - Unit tests to achieve 100% branch coverage in Credfeto.Services.Startup
 ### Changed
-- Renamed logging extension classes to follow LoggingExtensions naming convention and fixed duplicate EventIds
+- Renamed logging extension classes to the LoggingExtensions convention and fixed duplicate EventIds
 - SDK - Updated DotNet SDK to 10.0.301
 
 ## [1.1.149] - 2026-06-03
